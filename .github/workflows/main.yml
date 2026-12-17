@@ -18,10 +18,10 @@ jobs:
         uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: '17'
-
-      - name: Setup Android SDK
+          java-version: '17'- name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
       - name: Accept Android Licenses
         run: yes | sdkmanager --licenses
