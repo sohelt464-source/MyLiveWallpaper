@@ -358,6 +358,5 @@ class TimeWallpaperService : WallpaperService() {
             }
         }
 
-        private data class Solar(val sunrise: Int, val sunset: Int)
+    private data class Solar(val sunrise: Int, val sunset: Int)
     }
-}
