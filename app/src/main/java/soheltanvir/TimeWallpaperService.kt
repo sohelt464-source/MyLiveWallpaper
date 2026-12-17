@@ -352,11 +352,14 @@ class TimeWallpaperService : WallpaperService() {
 
             // Subtle crater marks make the lunar disc feel less like a flat icon.
             if (illumination > 0.08) {
-                val crater = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.argb(35, 120, 120, 105) }
+                val crater = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                    color = Color.argb(35, 120, 120, 105)
+                }
                 canvas.drawCircle(moonX - radius * .25f, moonY - radius * .22f, radius * .12f, crater)
                 canvas.drawCircle(moonX + radius * .22f, moonY + radius * .28f, radius * .08f, crater)
             }
         }
+    }
 
     private data class Solar(val sunrise: Int, val sunset: Int)
-    }
+}
